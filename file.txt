@@ -2,3 +2,5 @@ Hello World
 changes made to the file.txt file from feature branch
 
 Changes made from the Master branch by aditya
+
+Changes made to understand MR/PR from the feature branch
